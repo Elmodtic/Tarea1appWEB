@@ -1,0 +1,127 @@
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background-color: #f0f2f5;
+    display: flex;
+    justify-content: center;
+    padding: 20px;
+}
+
+.contenedor-principal {
+    width: 100%;
+    max-width: 650px; /* AUMENTADO: Antes era 400px, ahora es más ancho */
+    background-color: white;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+    overflow: hidden;
+}
+
+.tarjeta-perfil {
+    background-color: #0078d7;
+    color: white;
+    padding: 30px 40px; /* Más espacio interno */
+    text-align: center;
+}
+
+.info-personal p {
+    margin: 8px 0;
+    line-height: 1.5;
+}
+
+.hobbies-badge {
+    background-color: rgba(255,255,255,0.2);
+    padding: 5px 10px;
+    border-radius: 15px;
+    font-size: 0.9em;
+    margin: 0 3px;
+    display: inline-block;
+}
+
+/* ESTILOS DE LA CALCULADORA */
+.calculadora {
+    padding: 30px; /* Más margen */
+    background-color: #2c3e50;
+}
+
+.pantalla-calc {
+    width: 100%;
+    height: 70px;
+    font-size: 2.5rem;
+    text-align: right;
+    margin-bottom: 20px;
+    padding: 5px 15px;
+    background-color: #ecf0f1;
+    color: #333;
+    border: none;
+    border-radius: 8px;
+    box-sizing: border-box;
+}
+
+.botones-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+}
+
+.btn-calc {
+    padding: 20px 0; /* Botones más altos */
+    font-size: 1.4rem;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    background-color: #bdc3c7;
+    color: #2c3e50;
+    font-weight: bold;
+    transition: 0.1s;
+}
+
+    .btn-calc:hover {
+        background-color: #95a5a6;
+    }
+
+    .btn-calc:active {
+        transform: scale(0.98);
+    }
+
+.btn-operador {
+    background-color: #f39c12;
+    color: white;
+}
+
+    .btn-operador:hover {
+        background-color: #e67e22;
+    }
+
+.btn-borrar {
+    background-color: #c0392b;
+    color: white;
+    grid-column: span 2;
+}
+
+    .btn-borrar:hover {
+        background-color: #e74c3c;
+    }
+
+.btn-igual {
+    background-color: #27ae60;
+    color: white;
+    grid-column: span 1;
+}
+
+    .btn-igual:hover {
+        background-color: #2ecc71;
+    }
+
+button[value="0"] {
+    grid-column: span 4;
+    background-color: #bdc3c7;
+}
+/* --- ESTILO NUEVO PARA LA FOTO --- */
+.foto-perfil {
+    width: 150px; /* Tamaño de la foto */
+    height: 150px; /* Para que sea cuadrada */
+    object-fit: cover; /* Para que no se deforme si tu foto es rectangular */
+    border-radius: 50%; /* ¡La magia! Esto la hace redonda */
+    border: 5px solid rgba(255,255,255,0.8); /* Un borde blanco elegante */
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2); /* Sombra para que resalte */
+    margin-bottom: 20px; /* Espacio debajo de la foto */
+}
